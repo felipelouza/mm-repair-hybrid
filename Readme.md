@@ -1,4 +1,4 @@
-# Hybrid Compression for Memory-Efficient Matrix–Vector Multiplication
+# Better Matrix–Vector Multiplication via Hybrid Matrix Compression
 
 `mm-RePair-H` is a lossless matrix compression framework that supports matrix–vector
 multiplication directly over the compressed data, with no need to decompress first.
@@ -251,3 +251,19 @@ above.
 * [Felipe Louza](https://github.com/felipelouza)
 * [Giovanni Manzini](https://gitlab.com/manzai)
 * [Guilherme Telles](https://github.com/gptelles)
+
+## Citation
+
+Felipe Louza, Giovanni Manzini, and Guilherme P. Telles.
+"Better Matrix–Vector Multiplication via Hybrid Matrix Compression."
+In *Proceedings of the IEEE Data Compression Conference (DCC)*, 2027. To appear.
+
+```bibtex
+@inproceedings{louza2027hybrid,
+  title     = {Better Matrix--Vector Multiplication via Hybrid Matrix Compression},
+  author    = {Louza, Felipe and Manzini, Giovanni and Telles, Guilherme P.},
+  booktitle = {Proceedings of the IEEE Data Compression Conference (DCC)},
+  year      = {2027},
+  note      = {To appear}
+}
+```
