@@ -1,6 +1,9 @@
 # Better Matrix–Vector Multiplication via Hybrid Matrix Compression
 
-`mm-RePair-H` is a lossless matrix compression framework that supports matrix–vector
+[![C++ 17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=c%2B%2B&logoColor=white&style=flat-square)](https://en.cppreference.com/)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8+-3776ab?logo=python&logoColor=white&style=flat-square)](https://www.python.org/)
+
+`mm-repair-hybrid` is a lossless matrix compression framework that supports matrix–vector
 multiplication directly over the compressed data, with no need to decompress first.
 
 It extends [**mm-RePair**](https://gitlab.com/manzai/mm-repair/) by combining **grammar
